@@ -1,0 +1,9 @@
+{
+  "name": "kurtlar-konseyi-railway",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Kurtlar Konseyi web game and single-room WebRTC signaling server for Railway",
+  "scripts": { "start": "node kurtlar-konseyi-server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" }
+}
